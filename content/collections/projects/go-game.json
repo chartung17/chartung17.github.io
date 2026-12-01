@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>Built with Christian Morrow and Chuan Liu as a final project at the University of Pennsylvania. It plays by Chinese rules for one or two players, with board size, handicap, komi, and byo-yomi timers. Games can be saved and replayed as SGF files, and a practice mode works through Cho Chikun's elementary life-and-death problems.</p>",
+    "era": "earlier",
+    "image": "/media/projects/go.jpg",
+    "link": "/gogame.html",
+    "order": 120,
+    "source": "https://github.com/UPenn-CIT599/final-project-team1_gogame",
+    "summary": "A team-built Go game with timers, a computer opponent, replays, and 900 practice problems.",
+    "tech": "Java · Swing",
+    "title": "Go Game",
+    "year": "2020"
+  }
+}

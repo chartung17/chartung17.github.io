@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>Every minute, Bible Clock shows a verse whose chapter and verse match the hour and minute. Refresh for another verse with the same numbers, or mark a favorite for each time of day.</p><p>It offers seven translations, including the Douay-Rheims, the Clementine Vulgate, and the King James Version. The verses are prepared at build time from SQLite Bible databases and served as static files.</p>",
+    "era": "recent",
+    "image": "/media/projects/bible-clock.jpg",
+    "link": "https://chartung17.github.io/bible-clock/",
+    "order": 40,
+    "source": "https://github.com/chartung17/bible-clock",
+    "summary": "A clock that tells the time with a Bible verse: at 3:16, a verse numbered chapter 3, verse 16.",
+    "tech": "TypeScript · Next.js · SQLite",
+    "title": "Bible Clock",
+    "year": "2026"
+  }
+}

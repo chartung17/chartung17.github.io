@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>Choose a main image and a folder of tile images, set the tile size and transparency, and the app assembles the mosaic. Download the runnable JAR from the repository.</p>",
+    "era": "earlier",
+    "image": "/media/projects/photomosaic.jpg",
+    "order": 130,
+    "source": "https://github.com/chartung17/photomosaic",
+    "summary": "Builds a photomosaic of any picture from a folder of your own images.",
+    "tech": "Java · Swing",
+    "title": "Photomosaic Maker",
+    "year": "2021"
+  }
+}

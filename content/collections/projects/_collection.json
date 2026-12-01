@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "name": "Projects",
+  "entryName": "Project",
+  "fields": [
+    {
+      "type": "text",
+      "label": "Title",
+      "name": "title",
+      "required": true
+    },
+    {
+      "type": "textarea",
+      "label": "Summary",
+      "name": "summary",
+      "hint": "One or two sentences, shown on cards and lists."
+    },
+    {
+      "type": "select",
+      "label": "Where it's listed",
+      "name": "era",
+      "required": true,
+      "hint": "Featured projects get their own section on the home page; earlier ones go in the compact archive.",
+      "options": [
+        {
+          "value": "featured",
+          "label": "Featured"
+        },
+        {
+          "value": "recent",
+          "label": "Recent work"
+        },
+        {
+          "value": "earlier",
+          "label": "Earlier projects"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "label": "Year",
+      "name": "year"
+    },
+    {
+      "type": "text",
+      "label": "Built with",
+      "name": "tech",
+      "hint": "Languages and tools, separated by ·"
+    },
+    {
+      "type": "image",
+      "label": "Image",
+      "name": "image"
+    },
+    {
+      "type": "link",
+      "label": "Project link",
+      "name": "link",
+      "hint": "The live site or download page. Leave empty if there isn't one."
+    },
+    {
+      "type": "link",
+      "label": "Source code",
+      "name": "source"
+    },
+    {
+      "type": "number",
+      "label": "Order",
+      "name": "order",
+      "hint": "Lower numbers are listed first."
+    },
+    {
+      "type": "richtext",
+      "label": "About the project",
+      "name": "body"
+    }
+  ],
+  "path": "/projects/{slug}",
+  "sort": {
+    "field": "order",
+    "order": "asc"
+  },
+  "template": {
+    "content": [
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>{year} · {tech}</p>",
+                "align": "left",
+                "className": "gf-kicker",
+                "id": "Text-1"
+              }
+            },
+            {
+              "type": "EntryField",
+              "props": {
+                "field": "title",
+                "style": "title",
+                "copyLabel": "Copy code",
+                "className": "mt-3",
+                "id": "EntryField-2"
+              }
+            },
+            {
+              "type": "EntryField",
+              "props": {
+                "field": "summary",
+                "style": "text",
+                "copyLabel": "Copy code",
+                "className": "mt-5 text-xl text-muted-foreground",
+                "id": "EntryField-3"
+              }
+            },
+            {
+              "type": "ProjectLinks",
+              "props": {
+                "liveLabel": "Visit the project",
+                "sourceLabel": "Source code",
+                "className": "mt-8",
+                "id": "ProjectLinks-4"
+              }
+            },
+            {
+              "type": "EntryField",
+              "props": {
+                "field": "image",
+                "style": "text",
+                "copyLabel": "Copy code",
+                "className": "mt-12 border border-border shadow-sm",
+                "id": "EntryField-5"
+              }
+            },
+            {
+              "type": "EntryField",
+              "props": {
+                "field": "body",
+                "style": "text",
+                "copyLabel": "Copy code",
+                "className": "mt-12 text-lg",
+                "id": "EntryField-6"
+              }
+            },
+            {
+              "type": "Separator",
+              "props": {
+                "style": "default",
+                "className": "my-12",
+                "id": "Separator-7"
+              }
+            },
+            {
+              "type": "Button",
+              "props": {
+                "label": "← All projects",
+                "href": "/projects",
+                "variant": "link",
+                "size": "md",
+                "newTab": false,
+                "className": "px-0",
+                "id": "Button-8"
+              }
+            }
+          ],
+          "width": "narrow",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "",
+          "id": "Section-9"
+        }
+      }
+    ],
+    "root": {
+      "props": {
+        "title": "{title}",
+        "description": "{summary}",
+        "image": "{image}",
+        "className": ""
+      }
+    }
+  }
+}

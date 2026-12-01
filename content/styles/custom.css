@@ -1,0 +1,110 @@
+/* Site-wide CSS. Anything here overrides the blocks' own styles. */
+
+/* Editorial type: Cormorant Garamond reads best a little heavier and tighter than its defaults. */
+h1,
+h2,
+h3,
+.font-heading {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+}
+.gf-heading:where(h1) {
+  font-size: clamp(2.75rem, 6vw, 4.25rem);
+}
+.gf-heading:where(h2) {
+  font-size: clamp(2.25rem, 4vw, 3rem);
+}
+
+/* The home page's name, set large. */
+.gf-display {
+  font-size: clamp(3.5rem, 11vw, 7.5rem) !important;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+/* Small capitals above headings, in the accent color. */
+.gf-kicker {
+  color: var(--color-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+/* A thin accent rule under the hero, echoing the bar in the logo. */
+.gf-hero .gf-section-content::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 3px;
+  margin-top: 3rem;
+  background: var(--color-secondary);
+}
+
+/* Links in running text. */
+.gf-prose a,
+.gf-text a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--color-secondary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.gf-prose a:hover,
+.gf-text a:hover {
+  text-decoration-thickness: 2px;
+}
+.gf-prose h2 {
+  margin-top: 2.5rem;
+  font-size: 2rem;
+}
+.gf-prose code,
+.gf-text code {
+  font-size: 0.9em;
+  padding: 0.1em 0.3em;
+  border-radius: 0.25rem;
+  background: var(--color-muted);
+}
+
+/* The header: a hairline rule, and a logo sized for the monogram. */
+.gf-header {
+  border-bottom: 1px solid var(--color-border);
+}
+.gf-header img {
+  height: 2.25rem;
+  width: auto;
+}
+
+/* Project cards: square-ish corners, a hairline border, and a lift on hover. */
+.gf-project-cards .gf-card {
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+.gf-project-cards .gf-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -12px rgb(27 36 64 / 0.25);
+}
+.gf-project-cards .gf-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+/* The archive of earlier projects: a compact list with titles in the heading face. */
+.gf-archive .gf-list-item-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* The featured project's screenshot. */
+.gf-feature img {
+  border: 1px solid var(--color-border);
+  box-shadow: 0 20px 40px -24px rgb(27 36 64 / 0.35);
+}

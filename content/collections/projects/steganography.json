@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>Give it the address of an image and some text, or the address of a text file, and it hides the text in the image's pixels. Give it an image with hidden text and it reveals the message.</p>",
+    "era": "earlier",
+    "image": "/media/projects/steganography.jpg",
+    "link": "https://chartung17.github.io/steganography/",
+    "order": 100,
+    "source": "https://github.com/chartung17/steganography",
+    "summary": "Hides ASCII text inside image files, and reads back text it has hidden.",
+    "tech": "JavaScript · React",
+    "title": "Steganography",
+    "year": "2021"
+  }
+}

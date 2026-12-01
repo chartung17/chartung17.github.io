@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>Load a puzzle in the PBN format and the solver fills in the grid. Each row and column is solved with dynamic programming over the states of its clues, and the work runs in a Web Worker so the page stays responsive while it thinks.</p>",
+    "era": "recent",
+    "image": "/media/projects/nonogram-solver.jpg",
+    "link": "https://chartung17.github.io/nonogram-solver/",
+    "order": 30,
+    "source": "https://github.com/chartung17/nonogram-solver",
+    "summary": "Solves multicolor nonogram (paint-by-number) puzzles loaded from PBN files, right in the browser.",
+    "tech": "TypeScript · Next.js · Web Workers",
+    "title": "Nonogram Solver",
+    "year": "2026"
+  }
+}

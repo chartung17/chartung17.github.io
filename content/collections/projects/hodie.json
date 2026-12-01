@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p><em>Hodie</em> is Latin for “today.” Its central promise is that reminders are never lost: if the computer is asleep or off when a reminder is due, it appears as soon as Hodie is running again.</p><p>Rather than trying to fire each reminder at an exact moment, Hodie checks every 15 seconds for everything due between its last check and now, and saves each reminder with its own state (pending, snoozed, or dismissed). A reminder can be late, but it can't go missing.</p><ul><li>Month, week, day, and list views, with several color-coded calendars</li><li>Repeating events, with changes to one occurrence or all of them</li><li>One always-on-top reminders window with snooze and dismiss</li><li>Two-way Google Calendar sync, and .ics import and export</li><li>Runs quietly in the system tray, and can start when you log in</li></ul>",
+    "era": "recent",
+    "image": "/media/projects/hodie.jpg",
+    "link": "https://chartung17.github.io/hodie/",
+    "order": 10,
+    "source": "https://github.com/chartung17/hodie",
+    "summary": "A free, open-source desktop calendar for Windows, macOS, and Linux, built around reminders you can rely on.",
+    "tech": "Rust · Tauri · TypeScript",
+    "title": "Hodie",
+    "year": "2026"
+  }
+}
