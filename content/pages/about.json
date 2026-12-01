@@ -28,7 +28,7 @@
             {
               "type": "Text",
               "props": {
-                "content": "<p>I studied philosophy, classics, and economics at the University of Delaware and theology at Franciscan University before turning to computer science at the University of Pennsylvania. These days I build open-source software, chiefly <a href=\"/projects/goodfellow\">Goodfellow</a>, along with smaller projects like <a href=\"/projects/hodie\">Hodie</a> and <a href=\"/projects/counterdle\">Counterdle</a>.</p>",
+                "content": "<p>I studied philosophy, classics, and economics at the University of Delaware and theology at Franciscan University before turning to computer science at the University of Pennsylvania. After writing GPS data tools at Raytheon, I joined Patmos, where I now lead a team building full-stack web and mobile apps. On my own time I build open-source software, chiefly <a href=\"/projects/goodfellow\">Goodfellow</a>, along with smaller projects like <a href=\"/projects/hodie\">Hodie</a> and <a href=\"/projects/counterdle\">Counterdle</a>.</p>",
                 "align": "left",
                 "className": "mt-6 text-xl",
                 "id": "Text-54"
@@ -42,7 +42,7 @@
                     "type": "Button",
                     "props": {
                       "label": "Email me",
-                      "href": "mailto:chartung@udel.edu",
+                      "href": "mailto:chartung@alumni.upenn.edu",
                       "variant": "primary",
                       "size": "md",
                       "newTab": false,
@@ -109,21 +109,216 @@
               }
             },
             {
-              "type": "Text",
+              "type": "Timeline",
               "props": {
-                "content": "<p>An updated summary of my work history is coming soon. In the meantime, my full history is on <a href=\"https://www.linkedin.com/in/chartung17/\">LinkedIn</a>.</p>",
-                "align": "left",
-                "className": "mt-4 text-lg text-muted-foreground",
-                "id": "Text-61"
+                "entries": [
+                  {
+                    "title": "Technical Team Lead",
+                    "organization": "Patmos",
+                    "place": "",
+                    "dates": "June 2025 – Present",
+                    "details": "Lead a team of three junior developers across multiple full-stack projects, through mentoring and code reviews\nArchitect and maintain scalable full-stack web and mobile apps using TypeScript, React, React Native, Node.js, Python, and SQL databases (Postgres, MySQL, MariaDB)\nIdentify and resolve technical bottlenecks across projects, reducing time to delivery\nOversee technical direction for multiple products, choosing technologies and infrastructure for long-term scalability and maintainability"
+                  },
+                  {
+                    "title": "Senior Software Engineer",
+                    "organization": "Patmos",
+                    "place": "",
+                    "dates": "November 2023 – June 2025",
+                    "details": "Lead developer on several client-facing web and mobile applications, managing the full development lifecycle\nRewrote a high-throughput data processing pipeline in Python, cutting execution time by 75% and improving data accuracy\nImplemented CI/CD pipelines with Bitbucket to streamline deployments and improve reliability\nFound and fixed security vulnerabilities and inefficiencies before release\nIntegrated analytics and logging for real-time monitoring and data-driven decisions\nBuilt reusable internal tooling and libraries to standardize development workflows"
+                  },
+                  {
+                    "title": "Developer",
+                    "organization": "Patmos",
+                    "place": "",
+                    "dates": "September 2022 – November 2023",
+                    "details": "Developed web and mobile applications with React, React Native, Node.js, PHP (WordPress, ExpressionEngine), and FastAPI\nContributed to database design, query optimization, and backend APIs for SQL-based backends"
+                  },
+                  {
+                    "title": "Software Engineer",
+                    "organization": "Raytheon Intelligence & Space",
+                    "place": "",
+                    "dates": "June 2021 – July 2022",
+                    "details": "Developed Java programs to automate processing and visualizing GPS data\nWrote Python and Bash scripts to automate parts of the development process, increasing productivity by over 50%"
+                  }
+                ],
+                "className": "mt-8",
+                "id": "Timeline-61"
               }
             }
           ],
           "width": "narrow",
-          "padding": "md",
+          "padding": "lg",
           "background": "none",
           "backgroundImage": "",
           "className": "border-t border-border",
           "id": "Section-62"
+        }
+      },
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Heading",
+              "props": {
+                "text": "Skills",
+                "level": "h2",
+                "align": "left",
+                "className": "",
+                "anchor": "skills",
+                "id": "Heading-63"
+              }
+            },
+            {
+              "type": "Grid",
+              "props": {
+                "columns": "2",
+                "gap": "lg",
+                "className": "mt-8",
+                "items": [
+                  {
+                    "type": "Flex",
+                    "props": {
+                      "direction": "column",
+                      "justify": "start",
+                      "align": "start",
+                      "gap": "sm",
+                      "wrap": false,
+                      "className": "",
+                      "items": [
+                        {
+                          "type": "Heading",
+                          "props": {
+                            "text": "Languages and frameworks",
+                            "level": "h3",
+                            "align": "left",
+                            "className": "",
+                            "id": "Heading-64"
+                          }
+                        },
+                        {
+                          "type": "Text",
+                          "props": {
+                            "content": "<p>Python, TypeScript, React, React Native, SQL, Java, PHP</p>",
+                            "align": "left",
+                            "className": "text-muted-foreground",
+                            "id": "Text-65"
+                          }
+                        }
+                      ],
+                      "id": "Flex-66"
+                    }
+                  },
+                  {
+                    "type": "Flex",
+                    "props": {
+                      "direction": "column",
+                      "justify": "start",
+                      "align": "start",
+                      "gap": "sm",
+                      "wrap": false,
+                      "className": "",
+                      "items": [
+                        {
+                          "type": "Heading",
+                          "props": {
+                            "text": "Databases",
+                            "level": "h3",
+                            "align": "left",
+                            "className": "",
+                            "id": "Heading-67"
+                          }
+                        },
+                        {
+                          "type": "Text",
+                          "props": {
+                            "content": "<p>PostgreSQL, MySQL, MariaDB, relational database design, query optimization</p>",
+                            "align": "left",
+                            "className": "text-muted-foreground",
+                            "id": "Text-68"
+                          }
+                        }
+                      ],
+                      "id": "Flex-69"
+                    }
+                  },
+                  {
+                    "type": "Flex",
+                    "props": {
+                      "direction": "column",
+                      "justify": "start",
+                      "align": "start",
+                      "gap": "sm",
+                      "wrap": false,
+                      "className": "",
+                      "items": [
+                        {
+                          "type": "Heading",
+                          "props": {
+                            "text": "Data engineering",
+                            "level": "h3",
+                            "align": "left",
+                            "className": "",
+                            "id": "Heading-70"
+                          }
+                        },
+                        {
+                          "type": "Text",
+                          "props": {
+                            "content": "<p>Data pipeline design, data modeling, API design</p>",
+                            "align": "left",
+                            "className": "text-muted-foreground",
+                            "id": "Text-71"
+                          }
+                        }
+                      ],
+                      "id": "Flex-72"
+                    }
+                  },
+                  {
+                    "type": "Flex",
+                    "props": {
+                      "direction": "column",
+                      "justify": "start",
+                      "align": "start",
+                      "gap": "sm",
+                      "wrap": false,
+                      "className": "",
+                      "items": [
+                        {
+                          "type": "Heading",
+                          "props": {
+                            "text": "DevOps",
+                            "level": "h3",
+                            "align": "left",
+                            "className": "",
+                            "id": "Heading-73"
+                          }
+                        },
+                        {
+                          "type": "Text",
+                          "props": {
+                            "content": "<p>Bitbucket Pipelines, CI/CD, Git, cloud infrastructure, Docker</p>",
+                            "align": "left",
+                            "className": "text-muted-foreground",
+                            "id": "Text-74"
+                          }
+                        }
+                      ],
+                      "id": "Flex-75"
+                    }
+                  }
+                ],
+                "id": "Grid-76"
+              }
+            }
+          ],
+          "width": "narrow",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "border-t border-border",
+          "id": "Section-77"
         }
       },
       {
@@ -138,7 +333,7 @@
                 "align": "left",
                 "className": "",
                 "anchor": "education",
-                "id": "Heading-63"
+                "id": "Heading-78"
               }
             },
             {
@@ -150,7 +345,21 @@
                     "organization": "University of Pennsylvania",
                     "place": "Philadelphia, PA",
                     "dates": "2019 – 2021",
-                    "details": ""
+                    "details": "GPA 4.0"
+                  },
+                  {
+                    "title": "Master of Arts, Theology and Christian Ministry",
+                    "organization": "Franciscan University of Steubenville",
+                    "place": "Steubenville, OH",
+                    "dates": "2014 – 2016",
+                    "details": "GPA 3.9"
+                  },
+                  {
+                    "title": "B.A., Philosophy; B.A., Ancient Greek and Roman Studies; B.S., Economics",
+                    "organization": "University of Delaware",
+                    "place": "Newark, DE",
+                    "dates": "2009 – 2013",
+                    "details": "Honors with Distinction\nGPA 3.96"
                   },
                   {
                     "title": "Responsive Web Design; JavaScript Algorithms and Data Structures",
@@ -158,24 +367,10 @@
                     "place": "Online",
                     "dates": "2020",
                     "details": "Two certifications"
-                  },
-                  {
-                    "title": "Master of Arts, Theology and Christian Ministry",
-                    "organization": "Franciscan University of Steubenville",
-                    "place": "Steubenville, OH",
-                    "dates": "2014 – 2016",
-                    "details": ""
-                  },
-                  {
-                    "title": "Honors B.A. with Distinction, Philosophy and Ancient Greek and Roman Studies; B.S., Economics",
-                    "organization": "University of Delaware",
-                    "place": "Newark, DE",
-                    "dates": "2009 – 2013",
-                    "details": ""
                   }
                 ],
                 "className": "mt-8",
-                "id": "Timeline-64"
+                "id": "Timeline-79"
               }
             }
           ],
@@ -184,7 +379,7 @@
           "background": "none",
           "backgroundImage": "",
           "className": "border-t border-border",
-          "id": "Section-65"
+          "id": "Section-80"
         }
       }
     ],

@@ -16,7 +16,7 @@
                       "content": "<p>© Chris Hartung. Built with <a href=\"https://goodfellowcms.com/\">Goodfellow</a>.</p>",
                       "align": "left",
                       "className": "text-sm text-muted-foreground",
-                      "id": "Text-79"
+                      "id": "Text-94"
                     }
                   },
                   {
@@ -25,7 +25,7 @@
                       "menu": "footer",
                       "orientation": "horizontal",
                       "className": "text-sm",
-                      "id": "Menu-80"
+                      "id": "Menu-95"
                     }
                   }
                 ],
@@ -35,7 +35,7 @@
                 "gap": "md",
                 "wrap": true,
                 "className": "",
-                "id": "Flex-81"
+                "id": "Flex-96"
               }
             }
           ],
@@ -44,7 +44,7 @@
           "background": "muted",
           "backgroundImage": "",
           "className": "",
-          "id": "Section-82"
+          "id": "Section-97"
         }
       }
     ],

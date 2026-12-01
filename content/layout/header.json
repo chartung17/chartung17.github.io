@@ -14,7 +14,7 @@
                     "type": "SiteBrand",
                     "props": {
                       "show": "logo",
-                      "id": "SiteBrand-73",
+                      "id": "SiteBrand-88",
                       "className": ""
                     }
                   },
@@ -29,14 +29,14 @@
                             "orientation": "horizontal",
                             "menuButton": "md",
                             "buttonLabel": "Menu",
-                            "id": "Menu-74",
+                            "id": "Menu-89",
                             "className": ""
                           }
                         },
                         {
                           "type": "DarkModeSwitch",
                           "props": {
-                            "id": "DarkModeSwitch-75",
+                            "id": "DarkModeSwitch-90",
                             "className": ""
                           }
                         }
@@ -47,7 +47,7 @@
                       "gap": "md",
                       "wrap": true,
                       "className": "",
-                      "id": "Flex-76"
+                      "id": "Flex-91"
                     }
                   }
                 ],
@@ -57,7 +57,7 @@
                 "gap": "md",
                 "wrap": true,
                 "className": "",
-                "id": "Flex-77"
+                "id": "Flex-92"
               }
             }
           ],
@@ -66,7 +66,7 @@
           "background": "none",
           "backgroundImage": "",
           "className": "",
-          "id": "Section-78"
+          "id": "Section-93"
         }
       }
     ],

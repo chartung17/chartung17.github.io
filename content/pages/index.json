@@ -9,7 +9,7 @@
             {
               "type": "Text",
               "props": {
-                "content": "<p>Software developer</p>",
+                "content": "<p>Software engineer · Technical team lead</p>",
                 "align": "left",
                 "className": "gf-kicker",
                 "id": "Text-10"
@@ -28,7 +28,7 @@
             {
               "type": "Text",
               "props": {
-                "content": "<p>I build software that people can rely on without having to think about it, most recently <strong>Goodfellow</strong>, a website builder that lets anyone edit their site with nothing to host. Before software, I studied philosophy, classics, theology, and economics.</p>",
+                "content": "<p>I lead a team building full-stack web and mobile apps at Patmos. On my own time I build open-source software, most recently <strong>Goodfellow</strong>, a website builder that lets anyone edit their site with nothing to host. Before software, I studied philosophy, classics, theology, and economics.</p>",
                 "align": "left",
                 "className": "mt-6 max-w-2xl text-xl text-muted-foreground",
                 "id": "Text-12"
@@ -329,7 +329,7 @@
                         {
                           "type": "Text",
                           "props": {
-                            "content": "<p>I came to programming by way of the humanities. I hold a Master of Computer and Information Technology from the University of Pennsylvania, an M.A. in Theology from Franciscan University of Steubenville, and degrees in philosophy, ancient Greek and Roman studies, and economics from the University of Delaware.</p>",
+                            "content": "<p>I came to programming by way of the humanities. Since finishing at Penn, I've worked as a software engineer at Raytheon Intelligence &amp; Space and at Patmos, where I'm now a technical team lead. I hold a Master of Computer and Information Technology from the University of Pennsylvania, an M.A. in Theology from Franciscan University of Steubenville, and degrees in philosophy, ancient Greek and Roman studies, and economics from the University of Delaware.</p>",
                             "align": "left",
                             "className": "text-lg",
                             "id": "Text-35"
@@ -338,7 +338,7 @@
                         {
                           "type": "Button",
                           "props": {
-                            "label": "Education and experience",
+                            "label": "Experience and education",
                             "href": "/about",
                             "variant": "outline",
                             "size": "md",
@@ -396,7 +396,7 @@
                     "type": "Button",
                     "props": {
                       "label": "Email",
-                      "href": "mailto:chartung@udel.edu",
+                      "href": "mailto:chartung@alumni.upenn.edu",
                       "variant": "secondary",
                       "size": "md",
                       "newTab": false,
@@ -451,7 +451,7 @@
     "root": {
       "props": {
         "title": "Chris Hartung",
-        "description": "Software developer. Creator of Goodfellow, a git-based website builder, plus games, puzzles, and tools.",
+        "description": "Software engineer and technical team lead. Creator of Goodfellow, a git-based website builder, plus games, puzzles, and tools.",
         "image": "/media/projects/goodfellow.jpg",
         "className": ""
       }
