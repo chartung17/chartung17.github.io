@@ -360,13 +360,6 @@
                     "place": "Newark, DE",
                     "dates": "2009 – 2013",
                     "details": "Honors with Distinction\nGPA 3.96"
-                  },
-                  {
-                    "title": "Responsive Web Design; JavaScript Algorithms and Data Structures",
-                    "organization": "freeCodeCamp",
-                    "place": "Online",
-                    "dates": "2020",
-                    "details": "Two certifications"
                   }
                 ],
                 "className": "mt-8",
