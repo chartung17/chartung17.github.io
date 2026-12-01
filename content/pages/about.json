@@ -28,7 +28,7 @@
             {
               "type": "Text",
               "props": {
-                "content": "<p>I studied philosophy, classics, and economics at the University of Delaware and theology at Franciscan University before turning to computer science at the University of Pennsylvania. After writing GPS data tools at Raytheon, I joined Patmos, where I now lead a team building full-stack web and mobile apps. On my own time I build open-source software, chiefly <a href=\"/projects/goodfellow\">Goodfellow</a>, along with smaller projects like <a href=\"/projects/hodie\">Hodie</a> and <a href=\"/projects/counterdle\">Counterdle</a>.</p>",
+                "content": "<p>I studied philosophy, classics, and economics at the University of Delaware and theology at Franciscan University before turning to computer science at the University of Pennsylvania. After writing GPS data tools at Raytheon, I joined Patmos, where I now build full-stack web and mobile apps. On my own time I build open-source software, chiefly <a href=\"/projects/goodfellow\">Goodfellow</a>, along with smaller projects like <a href=\"/projects/hodie\">Hodie</a> and <a href=\"/projects/counterdle\">Counterdle</a>.</p>",
                 "align": "left",
                 "className": "mt-6 text-xl",
                 "id": "Text-54"
@@ -117,7 +117,7 @@
                     "organization": "Patmos",
                     "place": "",
                     "dates": "June 2025 – Present",
-                    "details": "Lead a team of three junior developers across multiple full-stack projects, through mentoring and code reviews\nArchitect and maintain scalable full-stack web and mobile apps using TypeScript, React, React Native, Node.js, Python, and SQL databases (Postgres, MySQL, MariaDB)\nIdentify and resolve technical bottlenecks across projects, reducing time to delivery\nOversee technical direction for multiple products, choosing technologies and infrastructure for long-term scalability and maintainability"
+                    "details": "Led a team of three junior developers across multiple full-stack projects, through mentoring and code reviews\nArchitected and maintained scalable full-stack web and mobile apps using TypeScript, React, React Native, Node.js, Python, and SQL databases (Postgres, MySQL, MariaDB)\nIdentified and d technical bottlenecks across projects, reducing time to delivery\nOversaw technical direction for multiple products, choosing technologies and infrastructure for long-term scalability and maintainability"
                   },
                   {
                     "title": "Senior Software Engineer",

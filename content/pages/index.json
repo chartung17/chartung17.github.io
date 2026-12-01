@@ -28,7 +28,7 @@
             {
               "type": "Text",
               "props": {
-                "content": "<p>I lead a team building full-stack web and mobile apps at Patmos. On my own time I build open-source software, most recently <strong>Goodfellow</strong>, a website builder that lets anyone edit their site with nothing to host. Before software, I studied philosophy, classics, theology, and economics.</p>",
+                "content": "<p>I build full-stack web and mobile apps at Patmos. On my own time I build open-source software, most recently <strong>Goodfellow</strong>, a website builder that lets anyone edit their site with nothing to host. Before software, I studied philosophy, classics, theology, and economics.</p>",
                 "align": "left",
                 "className": "mt-6 max-w-2xl text-xl text-muted-foreground",
                 "id": "Text-12"
