@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "data": {
+    "content": [
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Flex",
+              "props": {
+                "items": [
+                  {
+                    "type": "SiteBrand",
+                    "props": {
+                      "show": "logo",
+                      "id": "SiteBrand-73",
+                      "className": ""
+                    }
+                  },
+                  {
+                    "type": "Flex",
+                    "props": {
+                      "items": [
+                        {
+                          "type": "Menu",
+                          "props": {
+                            "menu": "main",
+                            "orientation": "horizontal",
+                            "menuButton": "md",
+                            "buttonLabel": "Menu",
+                            "id": "Menu-74",
+                            "className": ""
+                          }
+                        },
+                        {
+                          "type": "DarkModeSwitch",
+                          "props": {
+                            "id": "DarkModeSwitch-75",
+                            "className": ""
+                          }
+                        }
+                      ],
+                      "direction": "row",
+                      "justify": "end",
+                      "align": "center",
+                      "gap": "md",
+                      "wrap": true,
+                      "className": "",
+                      "id": "Flex-76"
+                    }
+                  }
+                ],
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md",
+                "wrap": true,
+                "className": "",
+                "id": "Flex-77"
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "sm",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "",
+          "id": "Section-78"
+        }
+      }
+    ],
+    "root": {
+      "props": {}
+    }
+  }
+}

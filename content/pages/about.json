@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "data": {
+    "content": [
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>About</p>",
+                "align": "left",
+                "className": "gf-kicker",
+                "id": "Text-52"
+              }
+            },
+            {
+              "type": "Heading",
+              "props": {
+                "text": "From philosophy to software",
+                "level": "h1",
+                "align": "left",
+                "className": "mt-3",
+                "id": "Heading-53"
+              }
+            },
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>I studied philosophy, classics, and economics at the University of Delaware and theology at Franciscan University before turning to computer science at the University of Pennsylvania. These days I build open-source software, chiefly <a href=\"/projects/goodfellow\">Goodfellow</a>, along with smaller projects like <a href=\"/projects/hodie\">Hodie</a> and <a href=\"/projects/counterdle\">Counterdle</a>.</p>",
+                "align": "left",
+                "className": "mt-6 text-xl",
+                "id": "Text-54"
+              }
+            },
+            {
+              "type": "Flex",
+              "props": {
+                "items": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Email me",
+                      "href": "mailto:chartung@udel.edu",
+                      "variant": "primary",
+                      "size": "md",
+                      "newTab": false,
+                      "className": "",
+                      "id": "Button-55"
+                    }
+                  },
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "GitHub",
+                      "href": "https://github.com/chartung17",
+                      "variant": "outline",
+                      "size": "md",
+                      "newTab": true,
+                      "className": "",
+                      "id": "Button-56"
+                    }
+                  },
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "LinkedIn",
+                      "href": "https://www.linkedin.com/in/chartung17/",
+                      "variant": "outline",
+                      "size": "md",
+                      "newTab": true,
+                      "className": "",
+                      "id": "Button-57"
+                    }
+                  }
+                ],
+                "direction": "row",
+                "justify": "start",
+                "align": "center",
+                "gap": "md",
+                "wrap": true,
+                "className": "mt-8",
+                "id": "Flex-58"
+              }
+            }
+          ],
+          "width": "narrow",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "",
+          "id": "Section-59"
+        }
+      },
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Heading",
+              "props": {
+                "text": "Experience",
+                "level": "h2",
+                "align": "left",
+                "className": "",
+                "anchor": "experience",
+                "id": "Heading-60"
+              }
+            },
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>An updated summary of my work history is coming soon. In the meantime, my full history is on <a href=\"https://www.linkedin.com/in/chartung17/\">LinkedIn</a>.</p>",
+                "align": "left",
+                "className": "mt-4 text-lg text-muted-foreground",
+                "id": "Text-61"
+              }
+            }
+          ],
+          "width": "narrow",
+          "padding": "md",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "border-t border-border",
+          "id": "Section-62"
+        }
+      },
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Heading",
+              "props": {
+                "text": "Education",
+                "level": "h2",
+                "align": "left",
+                "className": "",
+                "anchor": "education",
+                "id": "Heading-63"
+              }
+            },
+            {
+              "type": "Timeline",
+              "props": {
+                "entries": [
+                  {
+                    "title": "Master of Computer and Information Technology",
+                    "organization": "University of Pennsylvania",
+                    "place": "Philadelphia, PA",
+                    "dates": "2019 – 2021",
+                    "details": ""
+                  },
+                  {
+                    "title": "Responsive Web Design; JavaScript Algorithms and Data Structures",
+                    "organization": "freeCodeCamp",
+                    "place": "Online",
+                    "dates": "2020",
+                    "details": "Two certifications"
+                  },
+                  {
+                    "title": "Master of Arts, Theology and Christian Ministry",
+                    "organization": "Franciscan University of Steubenville",
+                    "place": "Steubenville, OH",
+                    "dates": "2014 – 2016",
+                    "details": ""
+                  },
+                  {
+                    "title": "Honors B.A. with Distinction, Philosophy and Ancient Greek and Roman Studies; B.S., Economics",
+                    "organization": "University of Delaware",
+                    "place": "Newark, DE",
+                    "dates": "2009 – 2013",
+                    "details": ""
+                  }
+                ],
+                "className": "mt-8",
+                "id": "Timeline-64"
+              }
+            }
+          ],
+          "width": "narrow",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "border-t border-border",
+          "id": "Section-65"
+        }
+      }
+    ],
+    "root": {
+      "props": {
+        "title": "About",
+        "description": "Chris Hartung's background, experience, and education.",
+        "image": "",
+        "className": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "menus": {
+    "main": [
+      {
+        "label": "Work",
+        "href": "/#work"
+      },
+      {
+        "label": "Projects",
+        "href": "/projects"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      }
+    ],
+    "footer": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/chartung17"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/chartung17/"
+      },
+      {
+        "label": "Email",
+        "href": "mailto:chartung@udel.edu"
+      }
+    ]
+  }
+}

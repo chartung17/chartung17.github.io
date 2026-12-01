@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>Goodfellow gives site owners a visual editor at <code>/admin</code>, built on the Puck editor. Pages are stored as JSON files in the site's own GitHub, GitLab, or Bitbucket repository, every Publish is a commit, and a free static host such as GitHub Pages rebuilds the site.</p><h2>Highlights</h2><ul><li><strong>No server.</strong> The admin panel is part of the static site and talks to the git host's API straight from the browser.</li><li><strong>Instant preview.</strong> The editor renders pages in the browser, so editors see changes before anything is published.</li><li><strong>Content as plain files.</strong> One JSON file per page, readable in any diff and portable to other tools.</li><li><strong>Extensible.</strong> Blocks are React components; there are block registries, themes, plugins, collections, scheduled publishing, and an AI assistant.</li><li><strong>Beyond the web.</strong> Builds also write the content as static JSON, which an Expo app shows natively on iPhone and Android.</li></ul><p>It started with small organizations run by volunteers and is built to suit larger ones too. It's free and open source (MIT), and released on npm. <strong>This site is built with it.</strong></p>",
+    "era": "featured",
+    "image": "/media/projects/goodfellow.jpg",
+    "link": "https://goodfellowcms.com/",
+    "order": 1,
+    "source": "https://github.com/goodfellow-cms/goodfellow-cms",
+    "summary": "A git-based website builder: a drag-and-drop editor for non-technical site owners, with no server, database, or monthly hosting bill.",
+    "tech": "TypeScript · React · Puck · Vite · Next.js",
+    "title": "Goodfellow",
+    "year": "2026"
+  }
+}

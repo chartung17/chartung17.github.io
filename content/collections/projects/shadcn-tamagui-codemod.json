@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>The codemod targets <code>@tamagui/tailwind</code>: Tailwind classes stay on <code>className</code>, and intrinsic elements become Tamagui's <code>html.*</code> elements, which render semantic HTML on the web and React Native primitives on native.</p><p>It rewrites source files in place and is meant to be reviewed as a diff. Anything it can't convert safely is left in place, marked with a <code>// TODO(native)</code> comment, and listed in a report. Its passes cover imports, elements, classes, <code>cn</code>/<code>cva</code>, selectors, Radix primitives, icons, and theme generation. It's still under construction.</p>",
+    "era": "recent",
+    "image": "/media/projects/shadcn-tamagui-codemod.jpg",
+    "order": 50,
+    "source": "https://github.com/chartung17/shadcn-tamagui-codemod",
+    "summary": "A codemod that rewrites React components styled with Tailwind, including shadcn/ui, into Tamagui components that run on web and native.",
+    "tech": "TypeScript · Node.js",
+    "title": "shadcn → Tamagui codemod",
+    "year": "2026"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>The bot plays random battles with any model available through LiteLLM. It tracks the battle's state and calls Smogon's damage calculator through a small Node.js bridge, so the model decides with real numbers in front of it.</p><p>In testing, <code>gemini-3.1-flash-lite</code> was by far the best of the free models; others were noticeably weaker or hit their free usage limits before a battle ended.</p>",
+    "era": "recent",
+    "image": "/media/projects/pokemon-showdown-bot.jpg",
+    "order": 60,
+    "source": "https://github.com/chartung17/pokemon-showdown-bot",
+    "summary": "An LLM-powered bot that plays random battles on Pokémon Showdown, backed by a real damage calculator.",
+    "tech": "Python · LiteLLM · poke-env",
+    "title": "Pokémon Showdown Bot",
+    "year": "2026"
+  }
+}

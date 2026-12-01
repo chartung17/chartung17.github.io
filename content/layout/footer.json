@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "data": {
+    "content": [
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Flex",
+              "props": {
+                "items": [
+                  {
+                    "type": "Text",
+                    "props": {
+                      "content": "<p>© Chris Hartung. Built with <a href=\"https://goodfellowcms.com/\">Goodfellow</a>.</p>",
+                      "align": "left",
+                      "className": "text-sm text-muted-foreground",
+                      "id": "Text-79"
+                    }
+                  },
+                  {
+                    "type": "Menu",
+                    "props": {
+                      "menu": "footer",
+                      "orientation": "horizontal",
+                      "className": "text-sm",
+                      "id": "Menu-80"
+                    }
+                  }
+                ],
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md",
+                "wrap": true,
+                "className": "",
+                "id": "Flex-81"
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "sm",
+          "background": "muted",
+          "backgroundImage": "",
+          "className": "",
+          "id": "Section-82"
+        }
+      }
+    ],
+    "root": {
+      "props": {}
+    }
+  }
+}

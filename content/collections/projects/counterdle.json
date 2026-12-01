@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>Like Absurdle, Counterdle doesn't pick a word in advance. But where Absurdle keeps the largest group of possible words, Counterdle searches for the response that leaves you needing the most guesses in the worst case, assuming perfect play, and breaks ties at random, so replaying the same guesses can lead to a different game.</p><ul><li>Whether a position can be finished in two more guesses is answered exactly, by checking every legal guess.</li><li>Deeper positions use a pruned beam search for an upper bound.</li><li>Before committing to a response it believes needs four or more guesses, the engine proves it can't be solved in three.</li><li>Hard mode scores every response against only the guesses that stay legal, so it can steer you into traps like <code>_ASTE</code>.</li><li>It all runs in the browser, with memoization and allocation-free pattern scoring.</li></ul>",
+    "era": "recent",
+    "image": "/media/projects/counterdle.jpg",
+    "link": "https://chartung17.github.io/counterdle/",
+    "order": 20,
+    "source": "https://github.com/chartung17/counterdle",
+    "summary": "An adversarial Wordle variant that uses minimax search to counter your every guess.",
+    "tech": "TypeScript · Next.js",
+    "title": "Counterdle",
+    "year": "2026"
+  }
+}

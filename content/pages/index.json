@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "data": {
+    "content": [
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>Software developer</p>",
+                "align": "left",
+                "className": "gf-kicker",
+                "id": "Text-10"
+              }
+            },
+            {
+              "type": "Heading",
+              "props": {
+                "text": "Chris Hartung",
+                "level": "h1",
+                "align": "left",
+                "className": "gf-display mt-4",
+                "id": "Heading-11"
+              }
+            },
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>I build software that people can rely on without having to think about it, most recently <strong>Goodfellow</strong>, a website builder that lets anyone edit their site with nothing to host. Before software, I studied philosophy, classics, theology, and economics.</p>",
+                "align": "left",
+                "className": "mt-6 max-w-2xl text-xl text-muted-foreground",
+                "id": "Text-12"
+              }
+            },
+            {
+              "type": "Flex",
+              "props": {
+                "items": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "See my work",
+                      "href": "/#work",
+                      "variant": "primary",
+                      "size": "lg",
+                      "newTab": false,
+                      "className": "",
+                      "id": "Button-13"
+                    }
+                  },
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "About me",
+                      "href": "/about",
+                      "variant": "outline",
+                      "size": "lg",
+                      "newTab": false,
+                      "className": "",
+                      "id": "Button-14"
+                    }
+                  }
+                ],
+                "direction": "row",
+                "justify": "start",
+                "align": "center",
+                "gap": "md",
+                "wrap": true,
+                "className": "mt-10",
+                "id": "Flex-15"
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "gf-hero",
+          "id": "Section-16"
+        }
+      },
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "MediaText",
+              "props": {
+                "media": "/media/projects/goodfellow.jpg",
+                "alt": "Goodfellow's home page",
+                "position": "right",
+                "width": "half",
+                "align": "center",
+                "rounded": true,
+                "className": "gf-feature",
+                "content": [
+                  {
+                    "type": "Text",
+                    "props": {
+                      "content": "<p>Featured project</p>",
+                      "align": "left",
+                      "className": "gf-kicker",
+                      "id": "Text-17"
+                    }
+                  },
+                  {
+                    "type": "Heading",
+                    "props": {
+                      "text": "Goodfellow",
+                      "level": "h2",
+                      "align": "left",
+                      "className": "mt-3",
+                      "id": "Heading-18"
+                    }
+                  },
+                  {
+                    "type": "Text",
+                    "props": {
+                      "content": "<p>A git-based website builder on the Puck visual editor. Site owners drag and drop at <code>/admin</code>; every Publish is a commit to their own repository, and a free static host rebuilds the site. No server, no database, no monthly bill.</p><p>It's open source, released on npm, and extensible with blocks, themes, and plugins. <em>This site is built with it.</em></p>",
+                      "align": "left",
+                      "className": "mt-4 text-lg",
+                      "id": "Text-19"
+                    }
+                  },
+                  {
+                    "type": "Flex",
+                    "props": {
+                      "items": [
+                        {
+                          "type": "Button",
+                          "props": {
+                            "label": "More about Goodfellow",
+                            "href": "/projects/goodfellow",
+                            "variant": "primary",
+                            "size": "md",
+                            "newTab": false,
+                            "className": "",
+                            "id": "Button-20"
+                          }
+                        },
+                        {
+                          "type": "Button",
+                          "props": {
+                            "label": "goodfellowcms.com",
+                            "href": "https://goodfellowcms.com/",
+                            "variant": "outline",
+                            "size": "md",
+                            "newTab": false,
+                            "className": "",
+                            "id": "Button-21"
+                          }
+                        },
+                        {
+                          "type": "Button",
+                          "props": {
+                            "label": "Try the demo",
+                            "href": "https://goodfellowcms.com/demo/admin/",
+                            "variant": "link",
+                            "size": "md",
+                            "newTab": false,
+                            "className": "",
+                            "id": "Button-22"
+                          }
+                        }
+                      ],
+                      "direction": "row",
+                      "justify": "start",
+                      "align": "center",
+                      "gap": "md",
+                      "wrap": true,
+                      "className": "mt-8",
+                      "id": "Flex-23"
+                    }
+                  }
+                ],
+                "id": "MediaText-24"
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "lg",
+          "background": "muted",
+          "backgroundImage": "",
+          "className": "",
+          "id": "Section-25"
+        }
+      },
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Heading",
+              "props": {
+                "text": "Recent work",
+                "level": "h2",
+                "align": "left",
+                "className": "",
+                "anchor": "work",
+                "id": "Heading-26"
+              }
+            },
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>Side projects from the past year: games, puzzles, and tools I wanted to exist.</p>",
+                "align": "left",
+                "className": "mt-3 text-lg text-muted-foreground",
+                "id": "Text-27"
+              }
+            },
+            {
+              "type": "CollectionList",
+              "props": {
+                "collection": "projects",
+                "layout": "cards",
+                "columns": "3",
+                "imageField": "image",
+                "summaryField": "summary",
+                "filterField": "era",
+                "filterValue": "recent",
+                "order": "default",
+                "show": "all",
+                "limit": 0,
+                "dateField": "",
+                "heading": "",
+                "moreLabel": "",
+                "moreHref": "",
+                "emptyText": "",
+                "className": "mt-10 gf-project-cards",
+                "id": "CollectionList-28"
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "",
+          "id": "Section-29"
+        }
+      },
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Heading",
+              "props": {
+                "text": "Earlier projects",
+                "level": "h2",
+                "align": "left",
+                "className": "",
+                "id": "Heading-30"
+              }
+            },
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>From when I was first learning to program, at Penn and on my own.</p>",
+                "align": "left",
+                "className": "mt-3 text-lg text-muted-foreground",
+                "id": "Text-31"
+              }
+            },
+            {
+              "type": "CollectionList",
+              "props": {
+                "collection": "projects",
+                "layout": "list",
+                "columns": "2",
+                "imageField": "",
+                "summaryField": "summary",
+                "filterField": "era",
+                "filterValue": "earlier",
+                "order": "default",
+                "show": "all",
+                "limit": 0,
+                "dateField": "",
+                "heading": "",
+                "moreLabel": "",
+                "moreHref": "",
+                "emptyText": "",
+                "className": "mt-8 gf-archive",
+                "id": "CollectionList-32"
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "border-t border-border",
+          "id": "Section-33"
+        }
+      },
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Grid",
+              "props": {
+                "columns": "2",
+                "gap": "lg",
+                "items": [
+                  {
+                    "type": "Heading",
+                    "props": {
+                      "text": "A little about me",
+                      "level": "h2",
+                      "align": "left",
+                      "className": "",
+                      "id": "Heading-34"
+                    }
+                  },
+                  {
+                    "type": "Flex",
+                    "props": {
+                      "direction": "column",
+                      "justify": "start",
+                      "align": "start",
+                      "gap": "md",
+                      "wrap": false,
+                      "className": "",
+                      "items": [
+                        {
+                          "type": "Text",
+                          "props": {
+                            "content": "<p>I came to programming by way of the humanities. I hold a Master of Computer and Information Technology from the University of Pennsylvania, an M.A. in Theology from Franciscan University of Steubenville, and degrees in philosophy, ancient Greek and Roman studies, and economics from the University of Delaware.</p>",
+                            "align": "left",
+                            "className": "text-lg",
+                            "id": "Text-35"
+                          }
+                        },
+                        {
+                          "type": "Button",
+                          "props": {
+                            "label": "Education and experience",
+                            "href": "/about",
+                            "variant": "outline",
+                            "size": "md",
+                            "newTab": false,
+                            "className": "",
+                            "id": "Button-36"
+                          }
+                        }
+                      ],
+                      "id": "Flex-37"
+                    }
+                  }
+                ],
+                "id": "Grid-38",
+                "className": ""
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "border-t border-border",
+          "id": "Section-39"
+        }
+      },
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Heading",
+              "props": {
+                "text": "Get in touch",
+                "level": "h2",
+                "align": "center",
+                "className": "",
+                "id": "Heading-40"
+              }
+            },
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>I'm always happy to talk about Goodfellow, a project of yours, or work.</p>",
+                "align": "center",
+                "className": "mt-3 text-lg opacity-90",
+                "id": "Text-41"
+              }
+            },
+            {
+              "type": "Flex",
+              "props": {
+                "items": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Email",
+                      "href": "mailto:chartung@udel.edu",
+                      "variant": "secondary",
+                      "size": "md",
+                      "newTab": false,
+                      "className": "",
+                      "id": "Button-42"
+                    }
+                  },
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "GitHub",
+                      "href": "https://github.com/chartung17",
+                      "variant": "outline",
+                      "size": "md",
+                      "newTab": true,
+                      "className": "",
+                      "id": "Button-43"
+                    }
+                  },
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "LinkedIn",
+                      "href": "https://www.linkedin.com/in/chartung17/",
+                      "variant": "outline",
+                      "size": "md",
+                      "newTab": true,
+                      "className": "",
+                      "id": "Button-44"
+                    }
+                  }
+                ],
+                "direction": "row",
+                "justify": "center",
+                "align": "center",
+                "gap": "md",
+                "wrap": true,
+                "className": "mt-8",
+                "id": "Flex-45"
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "lg",
+          "background": "primary",
+          "backgroundImage": "",
+          "className": "",
+          "id": "Section-46"
+        }
+      }
+    ],
+    "root": {
+      "props": {
+        "title": "Chris Hartung",
+        "description": "Software developer. Creator of Goodfellow, a git-based website builder, plus games, puzzles, and tools.",
+        "image": "/media/projects/goodfellow.jpg",
+        "className": ""
+      }
+    }
+  }
+}

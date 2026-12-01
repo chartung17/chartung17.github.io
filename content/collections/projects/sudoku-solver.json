@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>The same solver, twice: an executable written in C, and a Python version in a Jupyter notebook that runs online in Binder.</p>",
+    "era": "earlier",
+    "image": "/media/projects/sudoku.jpg",
+    "link": "https://mybinder.org/v2/gh/chartung17/sudoku-solver/main?filepath=SudokuSolver.ipynb",
+    "order": 140,
+    "source": "https://github.com/chartung17/sudoku-solver",
+    "summary": "Solves any sudoku puzzle, as a C program or a Jupyter notebook.",
+    "tech": "C · Python · Jupyter",
+    "title": "Sudoku Solver",
+    "year": "2021"
+  }
+}

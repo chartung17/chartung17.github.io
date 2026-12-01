@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fields": {
+    "body": "<p>A desktop chess game written in Java. The browser version runs the same Java code, transpiled to JavaScript with CheerpJ; the runnable JAR is in the repository.</p>",
+    "era": "earlier",
+    "image": "/media/projects/chess.jpg",
+    "link": "https://chartung17.github.io/chess/",
+    "order": 110,
+    "source": "https://github.com/chartung17/chess",
+    "summary": "A complete game of chess, written in Java and also playable in the browser.",
+    "tech": "Java · Swing · CheerpJ",
+    "title": "Chess",
+    "year": "2021"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "title": "Chris Hartung",
+  "description": "Software developer. Creator of Goodfellow, a git-based website builder, plus games, puzzles, and tools for everyday life.",
+  "url": "https://chartung17.github.io",
+  "favicon": "/media/favicon.svg",
+  "language": "en",
+  "logo": {
+    "alt": "Chris Hartung",
+    "src": "/media/logo.svg",
+    "darkSrc": "/media/logo-dark.svg"
+  },
+  "theme": {
+    "colors": {
+      "background": "#fbf8f3",
+      "foreground": "#1b2440",
+      "primary": "#1b2440",
+      "primaryForeground": "#fbf8f3",
+      "secondary": "#a8492a",
+      "secondaryForeground": "#ffffff",
+      "muted": "#f1ebe1",
+      "mutedForeground": "#5a6074",
+      "accent": "#efe4d6",
+      "accentForeground": "#1b2440",
+      "border": "#e2d9cb"
+    },
+    "darkMode": true,
+    "darkColors": {
+      "background": "#11151f",
+      "foreground": "#ece6da",
+      "primary": "#ece6da",
+      "primaryForeground": "#11151f",
+      "secondary": "#e08a64",
+      "secondaryForeground": "#11151f",
+      "muted": "#1a2030",
+      "mutedForeground": "#a9afbd",
+      "accent": "#232a3c",
+      "accentForeground": "#ece6da",
+      "border": "#2a3142"
+    },
+    "fonts": {
+      "body": "Source Sans 3",
+      "bodyCategory": "sans-serif",
+      "heading": "Cormorant Garamond",
+      "headingCategory": "serif"
+    },
+    "radius": "0.375rem"
+  },
+  "titleTemplate": "%s | Chris Hartung"
+}

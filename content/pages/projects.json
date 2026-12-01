@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "data": {
+    "content": [
+      {
+        "type": "Section",
+        "props": {
+          "content": [
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>Portfolio</p>",
+                "align": "left",
+                "className": "gf-kicker",
+                "id": "Text-47"
+              }
+            },
+            {
+              "type": "Heading",
+              "props": {
+                "text": "Projects",
+                "level": "h1",
+                "align": "left",
+                "className": "mt-3",
+                "id": "Heading-48"
+              }
+            },
+            {
+              "type": "Text",
+              "props": {
+                "content": "<p>Everything I've built that's worth showing, newest first. Each one links to its source code on GitHub.</p>",
+                "align": "left",
+                "className": "mt-4 max-w-2xl text-xl text-muted-foreground",
+                "id": "Text-49"
+              }
+            },
+            {
+              "type": "CollectionList",
+              "props": {
+                "collection": "projects",
+                "layout": "cards",
+                "columns": "3",
+                "imageField": "image",
+                "summaryField": "summary",
+                "filterField": "",
+                "filterValue": "",
+                "order": "default",
+                "show": "all",
+                "limit": 0,
+                "dateField": "",
+                "heading": "",
+                "moreLabel": "",
+                "moreHref": "",
+                "emptyText": "No projects yet.",
+                "className": "mt-12 gf-project-cards",
+                "id": "CollectionList-50"
+              }
+            }
+          ],
+          "width": "normal",
+          "padding": "lg",
+          "background": "none",
+          "backgroundImage": "",
+          "className": "",
+          "id": "Section-51"
+        }
+      }
+    ],
+    "root": {
+      "props": {
+        "title": "Projects",
+        "description": "Goodfellow, Hodie, Counterdle, and the rest of Chris Hartung's projects.",
+        "image": "",
+        "className": ""
+      }
+    }
+  }
+}
