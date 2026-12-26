@@ -34,6 +34,8 @@ To add a project, open **Collections → Projects** in the admin panel and choos
 
 `.github/workflows/deploy.yml` builds the site and publishes it with GitHub Pages on every push to `master`, and nightly when Goodfellow has fixes to install. In the repository's **Settings → Pages**, **Source** must be set to **GitHub Actions**.
 
+The sitemap lists this site's pages and the home page of every other public repository of mine with a GitHub Pages site, which `scripts/sitemap.mjs` finds and adds after each build. Each night `.github/workflows/sitemap.yml` compares it with the live one and deploys the site again if they differ.
+
 ## Other projects
 
 The source code for the projects on the site is in their own repositories, such as [goodfellow-cms](https://github.com/goodfellow-cms/goodfellow-cms), [hodie](https://github.com/chartung17/hodie), [counterdle](https://github.com/chartung17/counterdle), [nonogram-solver](https://github.com/chartung17/nonogram-solver), [bible-clock](https://github.com/chartung17/bible-clock), [shadcn-tamagui-codemod](https://github.com/chartung17/shadcn-tamagui-codemod), [pokemon-showdown-bot](https://github.com/chartung17/pokemon-showdown-bot), [steganography](https://github.com/chartung17/steganography), [chess](https://github.com/chartung17/chess), [photomosaic](https://github.com/chartung17/photomosaic), [sudoku-solver](https://github.com/chartung17/sudoku-solver), and [the Go game](https://github.com/UPenn-CIT599/final-project-team1_gogame).

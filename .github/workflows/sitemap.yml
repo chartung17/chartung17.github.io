@@ -1,0 +1,51 @@
+# Checks each night whether the live sitemap is out of date, such as when
+# another repository's GitHub Pages site was added or removed, and if it is,
+# starts the "Deploy to GitHub Pages" workflow (deploy.yml), which writes it
+# again. See scripts/sitemap.mjs.
+name: Sitemap
+
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sitemap
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.sitemap.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          check-latest: true
+          cache: npm
+      - run: npm ci
+      - run: npx goodfellow build
+      - id: sitemap
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/sitemap.mjs --check
+
+  start:
+    # Starts the build, without running any of the site's code.
+    needs: check
+    if: needs.check.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
