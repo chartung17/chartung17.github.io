@@ -213,6 +213,12 @@ jobs:
       - run: npm ci
       # Project sites live in a subfolder (/repository-name/); user and organization sites don't.
       - run: npx goodfellow build --base "${{ steps.pages.outputs.base_path }}/"
+      # Adds the other repositories' sites to the sitemap. If it can't, the site is still
+      # published, and sitemap.yml has it built again the next night.
+      - run: node scripts/sitemap.mjs
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
